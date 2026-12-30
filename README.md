@@ -1,6 +1,6 @@
 # doi2pdf
 
-[![zotero target version](https://img.shields.io/badge/Zotero-9%20%7C%2010.0.x-green?style=flat-square&logo=zotero&logoColor=CC2936)](https://www.zotero.org)
+[![zotero target version](https://img.shields.io/badge/Zotero-9%20%7C%2010.0.x%20%7C%2011.0.x-green?style=flat-square&logo=zotero&logoColor=CC2936)](https://www.zotero.org)
 [![License: AGPL-3.0-or-later](https://img.shields.io/github/license/CarhoJohn/doi2pdf)](LICENSE)
 
 **把 DOI 变成 Zotero 中的文献条目和 PDF 附件。**
